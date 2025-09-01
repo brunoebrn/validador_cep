@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador de CEP - Alagoas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Validador de CEP de Alagoas</h1>
+        <p>Insira um CEP e selecione o município para verificar se ele é válido.</p>
+
+        <div class="form-group">
+            <label for="cepInput">CEP:</label>
+            <input type="text" id="cepInput" placeholder="Ex: 57000-000" maxlength="9">
+        </div>
+
+        <div class="form-group">
+            <label for="municipioSelect">Município:</label>
+            <select id="municipioSelect">
+                <option value="">Selecione um município</option>
+            </select>
+        </div>
+
+        <button id="validarBtn">Validar</button>
+
+        <p id="resultado"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
